@@ -45,7 +45,7 @@ Cloud Computing and Artificial Intelligence.
 ### 🤝 Connect with Me
 
 <p align="left">
-<a href="YOUR_LINKEDIN_URL" target="_blank">
+<a href="https://www.linkedin.com/in/niraj-gadhavi09/" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin"
 alt="LinkedIn" height="45" width="45" />
 </a>
